@@ -2,7 +2,11 @@
 	// コピー時に文字色を保持
 	"editor.copyWithSyntaxHighlighting": true,
 	// 自動補完候補を無効化
-	"editor.quickSuggestions": false,
+	"editor.quickSuggestions": {
+		"comments": "off",
+		"strings": "off",
+		"other": "off"
+	},
 	"editor.suggestOnTriggerCharacters": false,
 	"editor.inlineSuggest.enabled": false,
 	"editor.parameterHints.enabled": false,
