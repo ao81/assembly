@@ -1,0 +1,12 @@
+KADAI   START
+        LAD     GR1,1
+        LAD     GR2,0
+
+LOOP    ADDA    GR2,GR1
+
+        CPA     GR1,=5
+        LAD     GR1,1,GR1
+        JMI     LOOP
+
+        RET
+        END
