@@ -1,0 +1,13 @@
+KADAI   START
+        LAD     GR1,5
+        LAD     GR2,0
+
+        CPA     GR1,=3
+        JMI     DONE
+        CPA     GR1,=7
+        JPL     DONE
+
+        LAD     GR2,1
+
+DONE    RET
+        END
