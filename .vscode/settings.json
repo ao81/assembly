@@ -17,5 +17,7 @@
 	"editor.wordBasedSuggestions": "off",
 	"editor.suggest.showWords": false,
 	// Enterキーによる候補の確定を無効化
-	"editor.acceptSuggestionOnEnter": "off"
+	"editor.acceptSuggestionOnEnter": "off",
+	"editor.tabSize": 8,
+	"editor.insertSpaces": true
 }
