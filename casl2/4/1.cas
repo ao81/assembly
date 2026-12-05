@@ -1,0 +1,12 @@
+KADAI   START
+        LAD     GR1,0
+        LAD     GR2,0
+
+        CPA     GR1,=0
+        JZE     ZERO
+        RET
+
+ZERO    LAD     GR2,1
+        RET
+        END
+        
