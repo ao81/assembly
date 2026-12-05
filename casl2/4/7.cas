@@ -1,0 +1,23 @@
+KADAI   START
+        LAD     GR1,0
+        LD      GR2,=-1
+
+LOOP    CPA     GR1,LEN
+        JZE     DONE
+        JPL     DONE
+
+        LD      GR3,DATA,GR1
+        ADDA    GR1,=1
+        CPA     GR3,=3
+        JMI     LOOP
+        CPA     GR3,=6
+        JPL     LOOP
+        
+        SUBA    GR1,=1
+        LD      GR2,GR1
+
+DONE    RET
+
+DATA    DC      7,-2,6,3,8,4
+LEN     DC      6
+        END
